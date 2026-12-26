@@ -11,7 +11,7 @@ export const site = {
   phone: { display: "+91 81929 29209", tel: "+918192929209" },
   helpline2: { display: "+91 81929 29209", tel: "+918192929209" },
   whatsapp: { number: "918192929209", message: "Hello, I would like to speak with a counsellor." },
-  email: "info@example.com",
+  email: "",
   address: {
     full: "Rapid Pillar No. 1370, Opp. Manogya Dham Jain Mandir, Mohiuddinpur, Meerut, Uttar Pradesh 250205",
   },
@@ -19,9 +19,9 @@ export const site = {
   helplineNoteHi: "24×7 निःशुल्क हेल्पलाइन · गोपनीय नशा मुक्ति एवं पुनर्वास सेवा",
   contactEndpoint: "",
   socials: [
-    { label: "Facebook", icon: "facebook", url: "https://facebook.com" },
-    { label: "Instagram", icon: "instagram", url: "https://instagram.com" },
-    { label: "YouTube", icon: "youtube", url: "https://youtube.com" },
+    { label: "Facebook", icon: "facebook", url: "" },
+    { label: "Instagram", icon: "instagram", url: "" },
+    { label: "YouTube", icon: "youtube", url: "" },
   ],
 };
 
@@ -35,7 +35,7 @@ export const nav = [
   { label: "Home", labelHi: "होम", to: "/" },
   { label: "About Us", labelHi: "हमारे बारे में", to: "/#about" },
   { label: "Our Treatment", labelHi: "हमारा उपचार", to: "/#programs" },
-  { label: "Testimonials", labelHi: "सफलता की कहानियाँ", to: "/#testimonials" },
+  { label: "Facilities", labelHi: "सुविधाएँ", to: "/#facilities" },
   { label: "FAQ", labelHi: "सामान्य प्रश्न", to: "/#faq" },
   { label: "Contact Us", labelHi: "संपर्क करें", to: "/#contact" },
 ];
@@ -65,30 +65,32 @@ export const images = {
 };
 
 export const hero = {
-  eyebrow: "Nasha Mukti Kendra · Meerut, UP",
-  eyebrowHi: "नशा मुक्ति केंद्र · मेरठ, उत्तर प्रदेश",
-  title: "Recovery begins with one honest conversation.",
-  titleHi: "स्वस्थ जीवन की शुरुआत एक ईमानदार बातचीत से होती है।",
-  text: "Jeevan Jyotii Foundation offers confidential, compassionate de-addiction care, with medical supervision, counselling and family support, in a calm, safe environment.",
-  textHi: "जीवन ज्योति फाउंडेशन शांत और सुरक्षित वातावरण में चिकित्सकीय देखरेख, परामर्श और पारिवारिक सहयोग के साथ गोपनीय नशा मुक्ति उपचार प्रदान करता है।",
+  eyebrow: "De-Addiction & Rehabilitation Centre · Meerut, UP",
+  eyebrowHi: "नशा मुक्ति एवं पुनर्वास केंद्र · मेरठ, उत्तर प्रदेश",
+  title: "Nasha Mukti Kendra in Meerut — Jeevan Jyotii Foundation",
+  titleHi: "नशा मुक्ति केंद्र, मेरठ — जीवन ज्योति फाउंडेशन",
+  subtitle: "Recovery begins with one honest conversation.",
+  subtitleHi: "स्वस्थ जीवन की शुरुआत एक ईमानदार बातचीत से होती है।",
+  text: "Jeevan Jyotii Foundation is a confidential drug and alcohol rehabilitation centre in Meerut offering medically supervised detox, psychiatric care, counselling and family support.",
+  textHi: "जीवन ज्योति फाउंडेशन मेरठ में एक गोपनीय नशा मुक्ति और पुनर्वास केंद्र है, जो चिकित्सकीय देखरेख, परामर्श और पारिवारिक सहयोग प्रदान करता है।",
   trust: ["Free consultation", "100% confidential", "24×7 helpline", "Medical & counselling team"],
   trustHi: ["निःशुल्क परामर्श", "100% गोपनीय", "24×7 हेल्पलाइन", "मेडिकल एवं काउंसलिंग टीम"],
 };
 
 export const stats = [
-  { num: 5200, suffix: "+", label: "Patients Counselled", hi: "मरीजों की काउंसलिंग", icon: "users" },
-  { num: 5300, suffix: "+", label: "Successful Recoveries", hi: "सफल रिकवरी", icon: "shield" },
-  { num: 20, suffix: " Yrs", label: "Years of Service", hi: "सेवा के वर्ष", icon: "activity" },
-  { num: 99, suffix: "%", label: "Success Rate", hi: "सफलता दर", icon: "stethoscope" },
-  { num: 90, suffix: "%", label: "Therapy Success Rate", hi: "थेरेपी सफलता दर", icon: "brain" },
-  { num: 70, suffix: "%", label: "Family Support Rate", hi: "पारिवारिक सहयोग दर", icon: "handshake" },
+  { value: "24×7", label: "Helpline Support", hi: "हेल्पलाइन सहायता", icon: "activity" },
+  { value: "100%", label: "Confidential Care", hi: "पूर्ण गोपनीयता", icon: "shield" },
+  { value: "Free", label: "Initial Consultation", hi: "निःशुल्क परामर्श", icon: "users" },
+  { value: "Medical", label: "Supervised Detox", hi: "चिकित्सकीय डिटॉक्स", icon: "stethoscope" },
+  { value: "Holistic", label: "Therapy & Yoga", hi: "थेरेपी एवं योग", icon: "brain" },
+  { value: "Family", label: "Counselling Support", hi: "पारिवारिक सहयोग", icon: "handshake" },
 ];
 
 export const about = {
-  title: "Nasha Mukti Kendra in Meerut",
-  titleHi: "मेरठ में विश्वसनीय नशा मुक्ति केंद्र",
+  title: "Trusted Drug & Alcohol Rehabilitation Centre in Meerut",
+  titleHi: "मेरठ में विश्वसनीय शराब एवं ड्रग पुनर्वास केंद्र",
   paragraphs: [
-    "Finding the right Nasha Mukti Kendra in Meerut is an important step toward a healthier, addiction-free life. Jeevan Jyotii Foundation is committed to helping individuals overcome alcohol, drug, tobacco and other substance addictions through professional care, guidance and structured rehabilitation.",
+    "Finding the right Nasha Mukti Kendra in Meerut is an important step toward a healthier, addiction-free life. Jeevan Jyotii Foundation is a dedicated de-addiction centre in Meerut helping individuals overcome alcohol, drug, tobacco and other substance dependencies through structured rehabilitation.",
     "Every person's recovery is different. Our experienced team works with personalised plans, counselling, behavioural therapy and wellness activities that look after both physical and emotional health.",
     "Family involvement matters. Counselling for families is an essential part of our approach, because recovery is easier when the people at home understand and support it.",
   ],
@@ -176,13 +178,14 @@ export const whyChoose = [
   { icon: "users", title: "Expert Counselling Psychologists", text: "Focused on genuine, human connection — an experienced support team that stays engaged with every single patient." },
 ];
 
-export const performanceMetrics = [
-  { label: "Successful Therapy", value: 90 },
-  { label: "Family Expert Support", value: 70 },
-  { label: "Patient Satisfaction", value: 99 },
+export const careStandards = [
+  "24×7 confidential helpline & guidance",
+  "Medical & psychiatric supervision",
+  "Individualised recovery & detox plans",
+  "Family counselling & structured aftercare",
 ];
 
-export const testimonialsConfirmed = true;
+export const testimonialsConfirmed = false;
 export const testimonials = [
   {
     name: "Nirmala Verma",

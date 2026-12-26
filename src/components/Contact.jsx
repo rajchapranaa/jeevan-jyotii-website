@@ -112,13 +112,15 @@ export default function Contact() {
                 {site.phone.display}
               </span>
             </a>
-            <a href={`mailto:${site.email}`} className="ci">
-              <Mail aria-hidden="true" />
-              <span>
-                <small>Email</small>
-                {site.email}
-              </span>
-            </a>
+            {site.email && (
+              <a href={`mailto:${site.email}`} className="ci">
+                <Mail aria-hidden="true" />
+                <span>
+                  <small>Email</small>
+                  {site.email}
+                </span>
+              </a>
+            )}
             <div className="ci">
               <MapPin aria-hidden="true" />
               <span>

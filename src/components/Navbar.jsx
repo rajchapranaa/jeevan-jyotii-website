@@ -45,7 +45,7 @@ export default function Navbar() {
       <header className={`nav ${scrolled || open ? "nav--solid" : ""}`}>
         <div className="container nav__bar">
           <Link to="/" className="brand" onClick={() => setOpen(false)}>
-            <img src={site.logo} alt="" width="66" height="66" />
+            <img src={site.logo} alt="Jeevan Jyotii Foundation logo" width="66" height="66" />
             <span>
               <strong>{lang === "hi" ? site.nameHi : site.name}</strong>
               <small>{lang === "hi" ? site.taglineHi : site.tagline}</small>

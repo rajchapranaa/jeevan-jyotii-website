@@ -37,8 +37,8 @@ export default function Facilities() {
                 key={f.title}
                 className="t-card"
                 variants={{
-                  hidden: { opacity: 0, y: 20 },
-                  show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+                  hidden: { opacity: 1, y: 12 },
+                  show: { opacity: 1, y: 0, transition: { duration: 0.45 } },
                 }}
               >
                 <div className="t-card__top">

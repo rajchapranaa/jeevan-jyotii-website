@@ -6,11 +6,11 @@ import { hero, images, telHref } from "../data/site.js";
 import { useSite } from "../context/SiteContext.jsx";
 
 const item = {
-  hidden: { opacity: 0, y: 24 },
+  hidden: { opacity: 1, y: 12 },
   show: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
   },
 };
 
@@ -23,7 +23,7 @@ export default function Hero() {
     <section className="hero" id="home">
       <SmartImage
         src={images.hero}
-        alt="Medical and rehabilitation support at Jeevan Jyoti Foundation"
+        alt="Confidential Nasha Mukti Kendra and rehabilitation care at Jeevan Jyotii Foundation, Meerut"
         className="hero__bg"
         priority
         label=""
@@ -35,7 +35,7 @@ export default function Hero() {
             key={lang}
             initial="hidden"
             animate="show"
-            transition={{ staggerChildren: 0.1, delayChildren: 0.05 }}
+            transition={{ staggerChildren: 0.08, delayChildren: 0.02 }}
             className="hero__content"
           >
             <motion.p variants={item} className="eyebrow eyebrow--gold">
@@ -44,6 +44,9 @@ export default function Hero() {
             <motion.h1 variants={item}>
               {isHi ? hero.titleHi : hero.title}
             </motion.h1>
+            <motion.p variants={item} className="hero__subtitle">
+              {isHi ? hero.subtitleHi : hero.subtitle}
+            </motion.p>
             <motion.p variants={item} className="hero__text">
               {isHi ? hero.textHi : hero.text}
             </motion.p>
@@ -67,30 +70,30 @@ export default function Hero() {
 
           <motion.aside
             className="hero__card"
-            initial={{ opacity: 0, y: 28, scale: 0.97 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
+            initial={{ opacity: 1, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{
-              duration: 0.8,
-              delay: 0.25,
+              duration: 0.6,
+              delay: 0.1,
               ease: [0.22, 1, 0.36, 1],
             }}
           >
             <div className="hero__card-grid">
               <div className="hero__card-stat">
-                <strong>5,200+</strong>
-                <span>{isHi ? "काउंसलिंग" : "Counselled"}</span>
+                <strong>24×7</strong>
+                <span>{isHi ? "हेल्पलाइन" : "Helpline"}</span>
               </div>
               <div className="hero__card-stat">
-                <strong>5,300+</strong>
-                <span>{isHi ? "सफल रिकवरी" : "Recovered"}</span>
+                <strong>100%</strong>
+                <span>{isHi ? "गोपनीय" : "Confidential"}</span>
               </div>
               <div className="hero__card-stat">
-                <strong>20 Yrs</strong>
-                <span>{isHi ? "अनुभव" : "Experience"}</span>
+                <strong>Free</strong>
+                <span>{isHi ? "परामर्श" : "Consultation"}</span>
               </div>
               <div className="hero__card-stat">
-                <strong>99%</strong>
-                <span>{isHi ? "सफलता दर" : "Success Rate"}</span>
+                <strong>Medical</strong>
+                <span>{isHi ? "देखरेख" : "Supervision"}</span>
               </div>
             </div>
             <a href={telHref} className="btn btn--gold btn--block">

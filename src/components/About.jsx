@@ -67,8 +67,8 @@ export default function About() {
                   key={item}
                   className="why-pill"
                   variants={{
-                    hidden: { opacity: 0, y: 12 },
-                    show: { opacity: 1, y: 0, transition: { duration: 0.45 } },
+                    hidden: { opacity: 1, y: 10 },
+                    show: { opacity: 1, y: 0, transition: { duration: 0.4 } },
                   }}
                 >
                   <CheckCircle2 size={18} aria-hidden="true" />

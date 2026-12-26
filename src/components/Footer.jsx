@@ -16,16 +16,15 @@ export default function Footer() {
       <div className="container footer__grid">
         <div>
           <Link to="/" className="brand brand--light">
-            <img src={site.logo} alt="" width="44" height="44" />
+            <img src={site.logo} alt="Jeevan Jyotii Foundation logo" width="44" height="44" />
             <span>
               <strong>{isHi ? site.nameHi : site.name}</strong>
               <small>{isHi ? site.taglineHi : site.tagline}</small>
             </span>
           </Link>
           <p className="footer__about">
-            Meerut&apos;s trusted rehabilitation &amp; de-addiction centre. 20+
-            years of service, 5,200+ patients counselled with compassion and
-            dignity.
+            Confidential, compassionate de-addiction care, medical supervision
+            and family counselling in Meerut, Uttar Pradesh.
           </p>
           <p className="footer__hi" lang="hi">
             {site.nameHi}
@@ -49,7 +48,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4>{isHi ? "हमारा उपचार" : "Our Treatments"}</h4>
+          <h3>{isHi ? "हमारा उपचार" : "Our Treatments"}</h3>
           <ul className="footer__list">
             {programs.map((p) => (
               <li key={p.title}>
@@ -63,7 +62,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4>{isHi ? "त्वरित लिंक" : "Quick Links"}</h4>
+          <h3>{isHi ? "त्वरित लिंक" : "Quick Links"}</h3>
           <ul className="footer__list">
             {nav.map((n) => (
               <li key={n.to + n.label}>
@@ -83,7 +82,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4>{isHi ? "संपर्क करें" : "Contact Us"}</h4>
+          <h3>{isHi ? "संपर्क करें" : "Contact Us"}</h3>
           <ul>
             <li className="footer__contact-item">
               <Phone size={16} aria-hidden="true" />

@@ -8,22 +8,29 @@ const SiteContext = createContext({
 });
 
 export function SiteProvider({ children }) {
-  const [lang, setLang] = useState(
-    () => localStorage.getItem("jjf_lang") || "en",
-  );
-  const [theme, setTheme] = useState(
-    () => localStorage.getItem("jjf_theme") || "light",
-  );
+  const [lang, setLang] = useState("en");
+  const [theme, setTheme] = useState("light");
+  const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
+    const savedLang = localStorage.getItem("jjf_lang");
+    const savedTheme = localStorage.getItem("jjf_theme");
+    if (savedLang === "en" || savedLang === "hi") setLang(savedLang);
+    if (savedTheme === "light" || savedTheme === "dark") setTheme(savedTheme);
+    setHydrated(true);
+  }, []);
+
+  useEffect(() => {
+    if (!hydrated) return;
     localStorage.setItem("jjf_lang", lang);
     document.documentElement.lang = lang === "hi" ? "hi" : "en";
-  }, [lang]);
+  }, [lang, hydrated]);
 
   useEffect(() => {
+    if (!hydrated) return;
     localStorage.setItem("jjf_theme", theme);
     document.documentElement.setAttribute("data-theme", theme);
-  }, [theme]);
+  }, [theme, hydrated]);
 
   const toggleTheme = () => setTheme((t) => (t === "light" ? "dark" : "light"));
 

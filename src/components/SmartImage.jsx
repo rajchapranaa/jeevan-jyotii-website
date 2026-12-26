@@ -20,19 +20,23 @@ export default function SmartImage({
 
   return (
     <div className={`smart-img-wrap ${className}`}>
-      {!loaded && <div className="smart-img-shimmer" aria-hidden="true" />}
+      {!priority && !loaded && <div className="smart-img-shimmer" aria-hidden="true" />}
       <img
         src={src}
         alt={alt}
         loading={priority ? "eager" : "lazy"}
-        decoding="async"
+        decoding={priority ? "sync" : "async"}
         fetchPriority={priority ? "high" : "auto"}
         onLoad={() => setLoaded(true)}
         onError={() => setFailed(true)}
-        style={{
-          opacity: loaded ? 1 : 0,
-          transform: loaded ? "scale(1)" : "scale(1.04)",
-        }}
+        style={
+          priority
+            ? undefined
+            : {
+                opacity: loaded ? 1 : 0,
+                transform: loaded ? "scale(1)" : "scale(1.04)",
+              }
+        }
       />
     </div>
   );

@@ -15,10 +15,10 @@ export default function Process() {
           {process.map((s, i) => (
             <motion.li
               key={s.title}
-              initial={{ opacity: 0, x: -20 }}
+              initial={{ opacity: 1, x: -12 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: 0.05 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.5, delay: 0.05 }}
             >
               <span className="timeline__num">
                 {String(i + 1).padStart(2, "0")}

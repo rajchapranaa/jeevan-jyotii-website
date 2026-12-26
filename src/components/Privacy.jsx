@@ -5,12 +5,6 @@ export default function Privacy() {
     <section className="section" style={{ paddingTop: "8rem" }}>
       <div className="container container--narrow prose">
         <h1>Privacy Policy</h1>
-        <p>
-          <em>
-            Placeholder text. Please have this reviewed and adapted before
-            publishing.
-          </em>
-        </p>
         <h2>Information we collect</h2>
         <p>
           If you contact us by phone, WhatsApp or the enquiry form, we receive
@@ -30,7 +24,9 @@ export default function Privacy() {
         </p>
         <h2>Contact</h2>
         <p>
-          Questions about this policy: {site.email} or {site.phone.display}.
+          Questions about this policy:{" "}
+          {site.email ? `${site.email} or ` : ""}
+          {site.phone.display}.
         </p>
       </div>
     </section>

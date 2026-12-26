@@ -16,8 +16,8 @@ export default function Programs() {
           eyebrow={isHi ? "हमारा उपचार" : "Our Treatment"}
           title={
             isHi
-              ? "हर प्रकार की लत के लिए विशेषज्ञ उपचार"
-              : "Specialised care for every kind of addiction"
+              ? "मेरठ में हर प्रकार की लत का विशेषज्ञ उपचार"
+              : "De-Addiction & Rehabilitation Programs in Meerut"
           }
           text={
             isHi
@@ -37,11 +37,11 @@ export default function Programs() {
               key={p.title}
               className="t-card"
               variants={{
-                hidden: { opacity: 0, y: 24 },
+                hidden: { opacity: 1, y: 14 },
                 show: {
                   opacity: 1,
                   y: 0,
-                  transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+                  transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
                 },
               }}
             >

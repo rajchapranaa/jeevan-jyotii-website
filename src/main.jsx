@@ -6,7 +6,8 @@ import { SiteProvider } from "./context/SiteContext.jsx";
 import App from "./App.jsx";
 import "./styles/index.css";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+const rootEl = document.getElementById("root");
+const tree = (
   <React.StrictMode>
     <BrowserRouter>
       <SiteProvider>
@@ -15,5 +16,11 @@ ReactDOM.createRoot(document.getElementById("root")).render(
         </MotionConfig>
       </SiteProvider>
     </BrowserRouter>
-  </React.StrictMode>,
+  </React.StrictMode>
 );
+
+if (rootEl.hasChildNodes()) {
+  ReactDOM.hydrateRoot(rootEl, tree);
+} else {
+  ReactDOM.createRoot(rootEl).render(tree);
+}
