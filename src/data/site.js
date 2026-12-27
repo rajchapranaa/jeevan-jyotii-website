@@ -11,7 +11,7 @@ export const site = {
   phone: { display: "+91 81929 29209", tel: "+918192929209" },
   helpline2: { display: "+91 81929 29209", tel: "+918192929209" },
   whatsapp: { number: "918192929209", message: "Hello, I would like to speak with a counsellor." },
-  email: "",
+  email: "sunitjeevanjyoti@gmail.com",
   address: {
     full: "Rapid Pillar No. 1373, Mohiuddinpur Sugar Mill, Near Indian Petrol Pump, Meerut, Uttar Pradesh 250205",
   },
