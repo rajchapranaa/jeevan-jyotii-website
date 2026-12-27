@@ -13,7 +13,7 @@ export const site = {
   whatsapp: { number: "918192929209", message: "Hello, I would like to speak with a counsellor." },
   email: "",
   address: {
-    full: "Rapid Pillar No. 1370, Opp. Manogya Dham Jain Mandir, Mohiuddinpur, Meerut, Uttar Pradesh 250205",
+    full: "Rapid Pillar No. 1373, Mohiuddinpur Sugar Mill, Near Indian Petrol Pump, Meerut, Uttar Pradesh 250205",
   },
   helplineNote: "24×7 Free Helpline · Confidential De-Addiction & Rehabilitation Care",
   helplineNoteHi: "24×7 निःशुल्क हेल्पलाइन · गोपनीय नशा मुक्ति एवं पुनर्वास सेवा",
